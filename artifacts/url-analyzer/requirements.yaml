@@ -1,0 +1,14 @@
+packages:
+  "framer-motion": "For premium page transitions and list animations"
+  "date-fns": "For human-readable date formatting"
+  "react-markdown": "For rendering the scraped markdown content"
+  "remark-gfm": "For github-flavored markdown support in raw content"
+
+images:
+  - path: "artifacts/url-analyzer/public/images/hero-bg.png"
+    description: "Abstract dark navy and slate geometric background with very subtle soft cyan and blue bioluminescent light leaks, extreme minimal, clean, professional, highly polished 3d render"
+    aspect_ratio: "16:9"
+
+notes:
+  - App relies on auto-generated Orval hooks from @workspace/api-client-react
+  - Force dark mode theme applied via CSS variables in root

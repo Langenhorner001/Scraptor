@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "URL Intelligence Analyzer"
+version = "1.0.0"
+id = "artifacts/url-analyzer"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 18103
+
+[services.development]
+run = "pnpm --filter @workspace/url-analyzer run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/url-analyzer", "run", "build" ]
+publicDir = "artifacts/url-analyzer/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "18103"
+BASE_PATH = "/"
